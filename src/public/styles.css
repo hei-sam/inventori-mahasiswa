@@ -30,6 +30,11 @@ th { color: #718078; font-size: 12px; }
 .badge { display: inline-block; border-radius: 999px; background: #e5f3e9; color: #19734d; padding: 5px 8px; font-size: 12px; }
 .badge.warning { background: #fff1c9; color: #8a5b00; }
 .badge.danger { background: #f9dddd; color: #a02c2c; }
+.actions { display: flex; gap: 6px; }
+.edit { background: #e7eee9; color: #355143; padding: 7px 9px; }
+.edit:hover { background: #d9e5dd; }
+.cancel { background: #e7eee9; color: #355143; }
+.cancel:hover { background: #d9e5dd; }
 .delete { background: #f4e5e5; color: #963535; padding: 7px 9px; }
 @media (max-width: 850px) { .summary { grid-template-columns: repeat(2, 1fr); } .grid { grid-template-columns: 1fr; } }
 @media (max-width: 500px) { .summary { grid-template-columns: 1fr 1fr; } header { align-items:flex-start; gap:12px; } }

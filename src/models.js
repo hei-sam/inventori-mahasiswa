@@ -33,6 +33,16 @@ class Product {
     this.#price = price;
   }
 
+  setName(name) {
+    if (typeof name !== 'string' || !name.trim()) throw new TypeError('Nama produk tidak boleh kosong');
+    this.#name = name.trim();
+  }
+
+  setCategory(category) {
+    if (typeof category !== 'string' || !category.trim()) throw new TypeError('Kategori tidak boleh kosong');
+    this.#category = category.trim();
+  }
+
   getStockStatus() {
     if (this.#stock === 0) return 'Habis';
     if (this.#stock <= 5) return 'Menipis';

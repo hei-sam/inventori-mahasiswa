@@ -40,8 +40,13 @@ class InventoryStore {
     const item = this.find(id);
     if (!item) return null;
 
+    if (input.name !== undefined) item.setName(String(input.name));
+    if (input.category !== undefined) item.setCategory(String(input.category));
     if (input.stock !== undefined) item.setStock(Number(input.stock));
     if (input.price !== undefined) item.setPrice(Number(input.price));
+    if (input.warranty !== undefined && 'warranty' in item) {
+      item.warranty = String(input.warranty).trim() || 'Tidak ada';
+    }
     return item;
   }
 

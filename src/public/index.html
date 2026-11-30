@@ -25,7 +25,7 @@
 
     <section class="grid">
       <form id="productForm" class="panel">
-        <h2>Tambah Produk</h2>
+        <h2 id="formTitle">Tambah Produk</h2>
         <label>Nama produk<input name="name" required placeholder="Contoh: Monitor 24 inci" /></label>
         <label>Kategori
           <select name="category">
@@ -37,7 +37,8 @@
         <label>Stok awal<input name="stock" type="number" min="0" required value="0" /></label>
         <label>Harga<input name="price" type="number" min="0" required value="0" /></label>
         <label>Garansi (opsional)<input name="warranty" placeholder="Contoh: 1 tahun" /></label>
-        <button type="submit">Simpan Produk</button>
+        <button id="submitButton" type="submit">Simpan Produk</button>
+        <button id="cancelButton" class="cancel" type="button" hidden>Batal Edit</button>
         <p id="formMessage" class="message" role="alert"></p>
       </form>
 
