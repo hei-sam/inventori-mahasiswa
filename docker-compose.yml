@@ -1,0 +1,11 @@
+services:
+  inventori:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: inventori-mahasiswa
+    ports:
+      - "3000:3000"
+    environment:
+      PORT: 3000
+    restart: unless-stopped
