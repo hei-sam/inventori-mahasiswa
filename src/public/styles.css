@@ -1,3 +1,4 @@
+/* Reset global: semua elemen menghitung lebar dengan memperhitungkan padding dan border. */
 * { box-sizing: border-box; }
 :root { font-family: Inter, system-ui, sans-serif; color: #16231d; background: #edf3ef; }
 body { margin: 0; }
